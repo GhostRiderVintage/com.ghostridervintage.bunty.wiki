@@ -9,3 +9,4 @@ Welcome to the com.ghostridervintage.bunty wiki!
 7. MySQLdb: python library
 8. PostMan
 9. github.
+10. Slack 

@@ -6,3 +6,10 @@ Things to learn:
 2. Parse Data coming from frontend.
 3. Parse the data before sending to frontend.
 4. Handle exception.
+
+### How to download?
+$ **pip install flask**
+or
+$ **pip3.6 install flask**
+
+[Video for installation on windows](https://www.youtube.com/watch?v=98JY6MvumVs)

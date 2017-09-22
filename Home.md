@@ -6,7 +6,7 @@ Welcome to the com.ghostridervintage.bunty wiki!
 4. Add PyDev to Eclipse
 5. pip: python library
 6. flask: python library
-7. MySQLdb: python library
+7. mysql.connector: python library
 8. PostMan
 9. github.
 10. Slack 
